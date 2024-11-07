@@ -22,7 +22,7 @@ RevTech envisions a world where technology and innovation continuously raise the
 [License](https://github.com/clgoerk/RevTech-Assignment-4/blob/main/LICENSE)
 
 # Reasoning
-### 1. Apache License 2.0
+### Apache License 2.0
 
 - **Why**: The Apache License 2.0 is popular among companies wanting to open-source their projects while protecting their trademarks and patents. It allows anyone to use, modify, and distribute the software (even commercially), but it requires that modified code clearly mentions changes and retains the license.
 
